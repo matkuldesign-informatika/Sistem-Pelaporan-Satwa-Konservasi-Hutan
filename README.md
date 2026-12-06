@@ -2,6 +2,8 @@
 
 Aplikasi web untuk pelaporan temuan satwa liar, perburuan, konflik satwa, dan kerusakan habitat hutan berbasis peran pengguna (*Publik*, *Pelapor*, *Petugas*, dan *Admin*).
 
+Demo langsung (mode statis): https://matkuldesign-informatika.github.io/Sistem-Pelaporan-Satwa-Konservasi-Hutan/
+
 ## Arsitektur Informasi
 
 Pembagian halaman dan fitur mengikuti dokumen `pengumpulan-bukti-pendukung-5260411008/1_arsitektur_informasi.jpg`:
