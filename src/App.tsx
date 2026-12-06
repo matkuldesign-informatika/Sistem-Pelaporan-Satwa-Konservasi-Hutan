@@ -38,7 +38,7 @@ const RequireRole: React.FC<{ role: UserRole; children: React.ReactNode }> = ({
 export function App() {
   return (
     <AppProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <Routes>
           {/* Publik */}
           <Route path="/" element={<LandingPage />} />
